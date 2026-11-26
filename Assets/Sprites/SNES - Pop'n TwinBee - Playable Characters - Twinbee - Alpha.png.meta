@@ -1,0 +1,1411 @@
+fileFormatVersion: 2
+guid: ed6d219d7958be04b8dc468e95c50afb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8263247654563380758
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_0
+  - first:
+      213: 3552611169847150033
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_1
+  - first:
+      213: -8248855619713808178
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_2
+  - first:
+      213: 3529996133989553669
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_3
+  - first:
+      213: -9133261177335319566
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_4
+  - first:
+      213: 3295929339882194425
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_5
+  - first:
+      213: 6171296704414918662
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_6
+  - first:
+      213: 8589046893743462071
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_7
+  - first:
+      213: -3735772467050387766
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_8
+  - first:
+      213: -7497657094473609556
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_9
+  - first:
+      213: 4371562413053008206
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_10
+  - first:
+      213: -576098283747547221
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_11
+  - first:
+      213: 199767981105115167
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_12
+  - first:
+      213: -1663465247848293720
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_13
+  - first:
+      213: -785543680761926895
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_14
+  - first:
+      213: -2043872159930560585
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_15
+  - first:
+      213: -3295573924310889781
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_16
+  - first:
+      213: 5527608984953585695
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_17
+  - first:
+      213: 2007196867653064166
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_18
+  - first:
+      213: -1335962803834379859
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_19
+  - first:
+      213: -8732454985307792534
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_20
+  - first:
+      213: -5969721598237611442
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_21
+  - first:
+      213: 2093269784980853415
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_22
+  - first:
+      213: 7691255168370389313
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_23
+  - first:
+      213: -8343740142049813545
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_24
+  - first:
+      213: -2105418037078936875
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_25
+  - first:
+      213: -1738506492347989124
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_26
+  - first:
+      213: 3095715088121875471
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_27
+  - first:
+      213: -6903592184670309398
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_28
+  - first:
+      213: -6888753096594699226
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_29
+  - first:
+      213: 2033784664052817072
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_30
+  - first:
+      213: 1991164964868585632
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_31
+  - first:
+      213: 6524549808756340857
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_32
+  - first:
+      213: -3442542035013363128
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_33
+  - first:
+      213: -2413204199910553021
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_34
+  - first:
+      213: -3488370878784361053
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_35
+  - first:
+      213: 8774219101715686192
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_36
+  - first:
+      213: 5088056059757438141
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_37
+  - first:
+      213: 7542121877246295586
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_38
+  - first:
+      213: 2635759182430023065
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_39
+  - first:
+      213: -4804851078150506136
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_40
+  - first:
+      213: 5339331671284524242
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_41
+  - first:
+      213: 8289627040870509682
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_42
+  - first:
+      213: -5307104007095319480
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_43
+  - first:
+      213: 4580534504940535323
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_44
+  - first:
+      213: 7438860231686588267
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_45
+  - first:
+      213: -2003808799695257764
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_46
+  - first:
+      213: -4221570509534405780
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_47
+  - first:
+      213: 709443407825806294
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_48
+  - first:
+      213: -9162786212140311115
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_49
+  - first:
+      213: -354257434257045689
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_50
+  - first:
+      213: -7812715132477493181
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_51
+  - first:
+      213: -5434889000097092919
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_52
+  - first:
+      213: -2701991386812869708
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_53
+  - first:
+      213: -3231057753098476062
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_54
+  - first:
+      213: 2335910171122345246
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_55
+  - first:
+      213: 7438024554798693524
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_56
+  - first:
+      213: -5368738421348019654
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_57
+  - first:
+      213: 6071342452386570017
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_58
+  - first:
+      213: 8033560244186928609
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_59
+  - first:
+      213: -7579652879885197789
+    second: SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Twinbee - Idle
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 345
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e745516f3fca270800000000000000
+      internalID: 8263247654563380758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - move_01
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 311
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f54774a54e7dbd20800000000000000
+      internalID: 3295929339882194425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - move02
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 311
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608a03ed7a9d4a550800000000000000
+      internalID: 6171296704414918662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_01
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 277
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b650c4a4ac623770800000000000000
+      internalID: 8589046893743462071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_02
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 277
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6e6c3fbbed72cc0800000000000000
+      internalID: -3735772467050387766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_03
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 277
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae863cc898f2f790800000000000000
+      internalID: -7497657094473609556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_04
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 277
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4959776ad8eaac30800000000000000
+      internalID: 4371562413053008206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_05
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 277
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7e389c9a94108f0800000000000000
+      internalID: -576098283747547221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_neutral_06
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 277
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10744f9be7b5c200800000000000000
+      internalID: 199767981105115167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_01
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 236
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf47057915b2a3e0800000000000000
+      internalID: -2043872159930560585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_02
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 236
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcac86ef9f4c342d0800000000000000
+      internalID: -3295573924310889781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_03
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 236
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f108a65d51306bc40800000000000000
+      internalID: 5527608984953585695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 236
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5dcb2aaeefadb10800000000000000
+      internalID: 2007196867653064166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_05
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 236
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1215c78e4b57de0800000000000000
+      internalID: -1335962803834379859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_low_move_06
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 236
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bd3a7157610d680800000000000000
+      internalID: -8732454985307792534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_01
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 190
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db14fe3c84153c80800000000000000
+      internalID: -8343740142049813545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_02
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 190
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2b534437d08c2e0800000000000000
+      internalID: -2105418037078936875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_03
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 190
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7343e36e859fd7e0800000000000000
+      internalID: -1738506492347989124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 190
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c4259887036fa20800000000000000
+      internalID: 3095715088121875471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_05
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 190
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3309e1c738130a0800000000000000
+      internalID: -6903592184670309398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - fire_high_move_06
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 190
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cc91c8e8b3660a0800000000000000
+      internalID: -6888753096594699226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 151
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc51826064793c10800000000000000
+      internalID: 2033784664052817072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_02
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 151
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8f1346cf902ab10800000000000000
+      internalID: 1991164964868585632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_03
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 151
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978b3468b7bdb8a50800000000000000
+      internalID: 6524549808756340857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_04
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 151
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a9dae2242a930d0800000000000000
+      internalID: -3442542035013363128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_05
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 151
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ac9ddd093928ed0800000000000000
+      internalID: -2413204199910553021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_06
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 112
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2736f209149420800000000000000
+      internalID: 2635759182430023065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_07
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 112
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869bf20d66db15db0800000000000000
+      internalID: -4804851078150506136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_08
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 112
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d428e4bddd191a40800000000000000
+      internalID: 5339331671284524242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_09
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 112
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c2f839fdbaa0370800000000000000
+      internalID: 8289627040870509682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_10
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 112
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844080716016956b0800000000000000
+      internalID: -5307104007095319480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 72
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e76601dd3519f30800000000000000
+      internalID: 4580534504940535323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_12
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 72
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67857bc7f32c3760800000000000000
+      internalID: 7438860231686588267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 72
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fbc58638a0134e0800000000000000
+      internalID: -2003808799695257764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 72
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bdfe80df7f965c0800000000000000
+      internalID: -4221570509534405780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: unused_15
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 72
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d323b7450378d900800000000000000
+      internalID: 709443407825806294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - hit_01
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 32
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74741109dbc651bf0800000000000000
+      internalID: -354257434257045689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee - hit_02
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 32
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3403c550bf8a39390800000000000000
+      internalID: -7812715132477493181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_01
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 7
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cae88bef356394b0800000000000000
+      internalID: -5434889000097092919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_02
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 7
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b39ad24629908ad0800000000000000
+      internalID: -2701991386812869708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_03
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 7
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e52bc9a71af823d0800000000000000
+      internalID: -3231057753098476062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_04
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 7
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1528f8ace1da6020800000000000000
+      internalID: 2335910171122345246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_05
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 7
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cb86b9ceb293760800000000000000
+      internalID: 7438024554798693524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_06
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 7
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a325f8fb9d86e75b0800000000000000
+      internalID: -5368738421348019654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_07
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 7
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f10480bcdb14450800000000000000
+      internalID: 6071342452386570017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_08
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 7
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5567c7a70fc7f60800000000000000
+      internalID: 8033560244186928609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Twinbee -  fall_09
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 7
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e1dad4dd9afc690800000000000000
+      internalID: -7579652879885197789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: def7b7fd86b220f4997bebeae7333b1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_0: 1091510947
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_1: 3552611169847150033
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_13: -1663465247848293720
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_14: -785543680761926895
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_2: -8248855619713808178
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_21: -5969721598237611442
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_22: 2093269784980853415
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_23: 7691255168370389313
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_3: 3529996133989553669
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_35: -3488370878784361053
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_36: 8774219101715686192
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_37: 5088056059757438141
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_38: 7542121877246295586
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_4: -9133261177335319566
+      SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_49: -9162786212140311115
+      Twinbee -  fall_01: -5434889000097092919
+      Twinbee -  fall_02: -2701991386812869708
+      Twinbee -  fall_03: -3231057753098476062
+      Twinbee -  fall_04: 2335910171122345246
+      Twinbee -  fall_05: 7438024554798693524
+      Twinbee -  fall_06: -5368738421348019654
+      Twinbee -  fall_07: 6071342452386570017
+      Twinbee -  fall_08: 8033560244186928609
+      Twinbee -  fall_09: -7579652879885197789
+      Twinbee - Idle: 8263247654563380758
+      Twinbee - fire_high_move_01: -8343740142049813545
+      Twinbee - fire_high_move_02: -2105418037078936875
+      Twinbee - fire_high_move_03: -1738506492347989124
+      Twinbee - fire_high_move_04: 3095715088121875471
+      Twinbee - fire_high_move_05: -6903592184670309398
+      Twinbee - fire_high_move_06: -6888753096594699226
+      Twinbee - fire_low_move_01: -2043872159930560585
+      Twinbee - fire_low_move_02: -3295573924310889781
+      Twinbee - fire_low_move_03: 5527608984953585695
+      Twinbee - fire_low_move_04: 2007196867653064166
+      Twinbee - fire_low_move_05: -1335962803834379859
+      Twinbee - fire_low_move_06: -8732454985307792534
+      Twinbee - fire_neutral_01: 8589046893743462071
+      Twinbee - fire_neutral_02: -3735772467050387766
+      Twinbee - fire_neutral_03: -7497657094473609556
+      Twinbee - fire_neutral_04: 4371562413053008206
+      Twinbee - fire_neutral_05: -576098283747547221
+      Twinbee - fire_neutral_06: 199767981105115167
+      Twinbee - hit_01: -354257434257045689
+      Twinbee - hit_02: -7812715132477493181
+      Twinbee - move02: 6171296704414918662
+      Twinbee - move_01: 3295929339882194425
+      unused_01: 2033784664052817072
+      unused_02: 1991164964868585632
+      unused_03: 6524549808756340857
+      unused_04: -3442542035013363128
+      unused_05: -2413204199910553021
+      unused_06: 2635759182430023065
+      unused_07: -4804851078150506136
+      unused_08: 5339331671284524242
+      unused_09: 8289627040870509682
+      unused_10: -5307104007095319480
+      unused_11: 4580534504940535323
+      unused_12: 7438860231686588267
+      unused_13: -2003808799695257764
+      unused_14: -4221570509534405780
+      unused_15: 709443407825806294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
