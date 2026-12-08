@@ -231,7 +231,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -295,7 +295,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Twinbee - Idle
+      name: 01.default
       rect:
         serializedVersion: 2
         x: 1
@@ -317,7 +317,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - move_01
+      name: 01.45
       rect:
         serializedVersion: 2
         x: 1
@@ -339,7 +339,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - move02
+      name: 01.90
       rect:
         serializedVersion: 2
         x: 38
@@ -361,7 +361,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_01
+      name: 02.fire.1
       rect:
         serializedVersion: 2
         x: 1
@@ -383,7 +383,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_02
+      name: 02.fire.2
       rect:
         serializedVersion: 2
         x: 40
@@ -405,7 +405,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_03
+      name: 02.fire.3
       rect:
         serializedVersion: 2
         x: 94
@@ -427,7 +427,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_04
+      name: 02.fire.4
       rect:
         serializedVersion: 2
         x: 129
@@ -449,7 +449,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_05
+      name: 02.fire.5
       rect:
         serializedVersion: 2
         x: 167
@@ -471,7 +471,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_neutral_06
+      name: 02.fire.6
       rect:
         serializedVersion: 2
         x: 214
@@ -493,7 +493,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_01
+      name: 02.45.1
       rect:
         serializedVersion: 2
         x: 3
@@ -515,7 +515,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_02
+      name: 02.45.2
       rect:
         serializedVersion: 2
         x: 40
@@ -537,7 +537,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_03
+      name: 02.45.3
       rect:
         serializedVersion: 2
         x: 93
@@ -559,7 +559,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_04
+      name: 02.45.4
       rect:
         serializedVersion: 2
         x: 128
@@ -581,7 +581,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_05
+      name: 02.45.5
       rect:
         serializedVersion: 2
         x: 165
@@ -603,7 +603,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_low_move_06
+      name: 02.45.6
       rect:
         serializedVersion: 2
         x: 214
@@ -625,7 +625,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_01
+      name: 02.90.1
       rect:
         serializedVersion: 2
         x: 6
@@ -647,7 +647,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_02
+      name: 02.90.2
       rect:
         serializedVersion: 2
         x: 43
@@ -669,7 +669,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_03
+      name: 02.90.3
       rect:
         serializedVersion: 2
         x: 94
@@ -691,7 +691,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_04
+      name: 02.90.4
       rect:
         serializedVersion: 2
         x: 128
@@ -713,7 +713,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_05
+      name: 02.90.5
       rect:
         serializedVersion: 2
         x: 167
@@ -735,7 +735,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - fire_high_move_06
+      name: 02.90.6
       rect:
         serializedVersion: 2
         x: 214
@@ -1087,7 +1087,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - hit_01
+      name: 03.hit.1
       rect:
         serializedVersion: 2
         x: 4
@@ -1109,7 +1109,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee - hit_02
+      name: 03.hit.2
       rect:
         serializedVersion: 2
         x: 67
@@ -1131,7 +1131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_01
+      name: 04.dead.1
       rect:
         serializedVersion: 2
         x: 5
@@ -1153,7 +1153,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_02
+      name: 04.dead.2
       rect:
         serializedVersion: 2
         x: 24
@@ -1175,7 +1175,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_03
+      name: 04.dead.3
       rect:
         serializedVersion: 2
         x: 42
@@ -1197,7 +1197,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_04
+      name: 04.dead.4
       rect:
         serializedVersion: 2
         x: 62
@@ -1219,7 +1219,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_05
+      name: 04.dead.5
       rect:
         serializedVersion: 2
         x: 79
@@ -1241,7 +1241,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_06
+      name: 04.dead.6
       rect:
         serializedVersion: 2
         x: 99
@@ -1263,7 +1263,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_07
+      name: 04.dead.7
       rect:
         serializedVersion: 2
         x: 114
@@ -1285,7 +1285,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_08
+      name: 04.dead.8
       rect:
         serializedVersion: 2
         x: 132
@@ -1307,7 +1307,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Twinbee -  fall_09
+      name: 04.dead.9
       rect:
         serializedVersion: 2
         x: 149
@@ -1342,6 +1342,38 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      01.45: 3295929339882194425
+      01.90: 6171296704414918662
+      01.default: 8263247654563380758
+      02.45.1: -2043872159930560585
+      02.45.2: -3295573924310889781
+      02.45.3: 5527608984953585695
+      02.45.4: 2007196867653064166
+      02.45.5: -1335962803834379859
+      02.45.6: -8732454985307792534
+      02.90.1: -8343740142049813545
+      02.90.2: -2105418037078936875
+      02.90.3: -1738506492347989124
+      02.90.4: 3095715088121875471
+      02.90.5: -6903592184670309398
+      02.90.6: -6888753096594699226
+      02.fire.1: 8589046893743462071
+      02.fire.2: -3735772467050387766
+      02.fire.3: -7497657094473609556
+      02.fire.4: 4371562413053008206
+      02.fire.5: -576098283747547221
+      02.fire.6: 199767981105115167
+      03.hit.1: -354257434257045689
+      03.hit.2: -7812715132477493181
+      04.dead.1: -5434889000097092919
+      04.dead.2: -2701991386812869708
+      04.dead.3: -3231057753098476062
+      04.dead.4: 2335910171122345246
+      04.dead.5: 7438024554798693524
+      04.dead.6: -5368738421348019654
+      04.dead.7: 6071342452386570017
+      04.dead.8: 8033560244186928609
+      04.dead.9: -7579652879885197789
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_0: 1091510947
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_1: 3552611169847150033
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_13: -1663465247848293720
@@ -1357,38 +1389,6 @@ TextureImporter:
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_38: 7542121877246295586
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_4: -9133261177335319566
       SNES - Pop'n TwinBee - Playable Characters - Twinbee - Alpha_49: -9162786212140311115
-      Twinbee -  fall_01: -5434889000097092919
-      Twinbee -  fall_02: -2701991386812869708
-      Twinbee -  fall_03: -3231057753098476062
-      Twinbee -  fall_04: 2335910171122345246
-      Twinbee -  fall_05: 7438024554798693524
-      Twinbee -  fall_06: -5368738421348019654
-      Twinbee -  fall_07: 6071342452386570017
-      Twinbee -  fall_08: 8033560244186928609
-      Twinbee -  fall_09: -7579652879885197789
-      Twinbee - Idle: 8263247654563380758
-      Twinbee - fire_high_move_01: -8343740142049813545
-      Twinbee - fire_high_move_02: -2105418037078936875
-      Twinbee - fire_high_move_03: -1738506492347989124
-      Twinbee - fire_high_move_04: 3095715088121875471
-      Twinbee - fire_high_move_05: -6903592184670309398
-      Twinbee - fire_high_move_06: -6888753096594699226
-      Twinbee - fire_low_move_01: -2043872159930560585
-      Twinbee - fire_low_move_02: -3295573924310889781
-      Twinbee - fire_low_move_03: 5527608984953585695
-      Twinbee - fire_low_move_04: 2007196867653064166
-      Twinbee - fire_low_move_05: -1335962803834379859
-      Twinbee - fire_low_move_06: -8732454985307792534
-      Twinbee - fire_neutral_01: 8589046893743462071
-      Twinbee - fire_neutral_02: -3735772467050387766
-      Twinbee - fire_neutral_03: -7497657094473609556
-      Twinbee - fire_neutral_04: 4371562413053008206
-      Twinbee - fire_neutral_05: -576098283747547221
-      Twinbee - fire_neutral_06: 199767981105115167
-      Twinbee - hit_01: -354257434257045689
-      Twinbee - hit_02: -7812715132477493181
-      Twinbee - move02: 6171296704414918662
-      Twinbee - move_01: 3295929339882194425
       unused_01: 2033784664052817072
       unused_02: 1991164964868585632
       unused_03: 6524549808756340857
