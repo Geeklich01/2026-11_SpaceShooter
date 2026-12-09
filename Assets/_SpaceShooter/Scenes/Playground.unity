@@ -350,7 +350,7 @@ Transform:
   m_GameObject: {fileID: 230554002}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 10.61, y: 10, z: 0}
+  m_LocalPosition: {x: 10.609999, y: 10, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -980,7 +980,7 @@ Transform:
   m_GameObject: {fileID: 1306527856}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.13, y: -0.00000047683716, z: 0}
+  m_LocalPosition: {x: 5.13, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1273,7 +1273,7 @@ Transform:
   m_GameObject: {fileID: 1739426160}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.00000013411045, y: 10, z: 0}
+  m_LocalPosition: {x: 0.00000035762787, y: 10, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1549,7 +1549,7 @@ Transform:
   m_GameObject: {fileID: 2136659327}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.1300006, y: 10, z: 0}
+  m_LocalPosition: {x: 5.13, y: 10, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1680,6 +1680,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1483447050624079583, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943235106012685677, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
+      propertyPath: shoot
+      value: 
+      objectReference: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    - target: {fileID: 1943235106012685677, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
+      propertyPath: shotPrefab
+      value: 
+      objectReference: {fileID: 7771104205276462681, guid: 2d250630463ac214bb4d6bc4c7beb602, type: 3}
     - target: {fileID: 3708363685076737430, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1735,11 +1747,11 @@ SceneRoots:
   m_Roots:
   - {fileID: 519420032}
   - {fileID: 619394802}
+  - {fileID: 1197249822297222022}
   - {fileID: 1436958003}
   - {fileID: 448379964}
   - {fileID: 120659045}
-  - {fileID: 7637812863939588271}
   - {fileID: 369254619}
   - {fileID: 2126112507}
   - {fileID: 2018896339}
-  - {fileID: 1197249822297222022}
+  - {fileID: 7637812863939588271}

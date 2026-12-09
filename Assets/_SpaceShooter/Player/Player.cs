@@ -4,11 +4,20 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    [Header("Prefabs")]
+    [SerializeField] GameObject shotPrefab;
+
+    [Header("InputActions")]
     [SerializeField] InputActionReference move;
+    [Space]
+    [SerializeField] InputActionReference shoot;
+    
+    [Header("Properties")]
     [SerializeField] float speed = 10f;
 
     Vector2 rawMovement;
-    Rigidbody2D rigidbody;
+    private Rigidbody2D rigidbody;
+    private bool mustShoot = false;
 
     private void Awake()
     {
@@ -18,10 +27,13 @@ public class Player : MonoBehaviour
     private void OnEnable()
     {
         move.action.Enable();
+        shoot.action.Enable();
 
         move.action.started += OnMove;
         move.action.performed += OnMove;
         move.action.canceled += OnMove;
+
+        shoot.action.started += OnShoot;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -35,20 +47,34 @@ public class Player : MonoBehaviour
     {
         //transform.position += (Vector3)(rawMovement * 10f * Time.deltaTime);
         rigidbody.linearVelocity = rawMovement * speed;
+
+        if (mustShoot)
+        {
+            mustShoot = false;
+            Instantiate(shotPrefab, transform.position, Quaternion.identity);
+        }
     }
 
     private void OnDisable()
     {
         move.action.Disable();        
+        shoot.action.Disable();
         
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
+
+        shoot.action.started -= OnShoot;
     }
     
     private void OnMove(InputAction.CallbackContext context)
     {
         //rawMovement = context.ReadValue<Vector2>();
         rawMovement = context.ReadValue<Vector2>();
+    }
+
+    private void OnShoot(InputAction.CallbackContext context)
+    {
+        mustShoot = true;
     }
 }
