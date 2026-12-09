@@ -4,8 +4,9 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
-    [Header("Prefabs")]
+    [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
+    [SerializeField] Transform shotPosition;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -51,7 +52,7 @@ public class Player : MonoBehaviour
         if (mustShoot)
         {
             mustShoot = false;
-            Instantiate(shotPrefab, transform.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
         }
     }
 
