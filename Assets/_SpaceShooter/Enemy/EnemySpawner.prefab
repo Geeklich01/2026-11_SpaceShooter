@@ -48,7 +48,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   topLeft: {fileID: 9183861481851776102}
   botRight: {fileID: 2424429646032915556}
-  enemyPrefab: {fileID: 2086064413915097053, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+  enemyPrefabs:
+  - {fileID: 3455859408880624783, guid: 2331371f0c1bf2d42bdcaa71756c95dd, type: 3}
+  - {fileID: 2086064413915097053, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+  - {fileID: 7716359816759876668, guid: ea9988a457995aa4eb7b6f8f1120c145, type: 3}
   minWaveSize: 3
   maxWaveSize: 5
   spawnWaveDelay: 3

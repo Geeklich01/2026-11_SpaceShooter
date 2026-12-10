@@ -30,14 +30,28 @@ public class EnemySpawner : MonoBehaviour
             float randY = Random.Range(topLeft.position.y, botRight.position.y);
 
             Vector3 spawnPosition = new Vector3(randX, randY);
-            int enemyToSpawn = groupSize < 3 ? 1 : 0;
+            int spawnIndex = getSpawnIndex(groupSize);
             for (int i = 0; i < groupSize; i++)
             {
-                Instantiate(enemyPrefabs[enemyToSpawn], spawnPosition, Quaternion.identity);
+                Instantiate(enemyPrefabs[spawnIndex], spawnPosition, Quaternion.identity);
                 yield return new WaitForSeconds(spawnDelay);
             }
 
             yield return new WaitForSeconds(spawnWaveDelay);
+        }
+    }
+
+    private int getSpawnIndex(int groupSize)
+    {
+        if (groupSize > 3)
+        {
+            return 2;
+        }
+        else if (groupSize > 1) {
+            return 1;
+        } else
+        {
+            return 0;
         }
     }
 }
