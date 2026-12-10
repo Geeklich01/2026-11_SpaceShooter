@@ -153,6 +153,7 @@ MonoBehaviour:
   move: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   shoot: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   speed: 10
+  health: 200
 --- !u!50 &2764473306711859625
 Rigidbody2D:
   serializedVersion: 5
@@ -191,7 +192,7 @@ GameObject:
   - component: {fileID: 1710580220111669650}
   - component: {fileID: 2895868159146019368}
   m_Layer: 0
-  m_Name: 01.default
+  m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
