@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 290340139711638029}
   - component: {fileID: 2197403146081186393}
-  - component: {fileID: 3666995839706854103}
   - component: {fileID: 4082566811889592573}
+  - component: {fileID: 3666995839706854103}
+  - component: {fileID: 3792563664125058682}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Enemy
@@ -82,23 +83,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1, y: 1.1}
   m_EdgeRadius: 0
---- !u!114 &3666995839706854103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2086064413915097053}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5637e92c88f05284ca7f8b87bcf5d905, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  speed: 2
-  lifeTime: 10
-  shotPrefab: {fileID: 1802324375338435936, guid: 12771eec1de16df4192e05da058589cb, type: 3}
-  shotPosition: {fileID: 870134680903387524}
-  shotRate: 1
 --- !u!50 &4082566811889592573
 Rigidbody2D:
   serializedVersion: 5
@@ -126,6 +110,35 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &3666995839706854103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086064413915097053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5637e92c88f05284ca7f8b87bcf5d905, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  lifeTime: 10
+  shotPrefab: {fileID: 1802324375338435936, guid: 12771eec1de16df4192e05da058589cb, type: 3}
+  shotPosition: {fileID: 870134680903387524}
+  shotRate: 1
+--- !u!114 &3792563664125058682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086064413915097053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b911485820380941a5083b1198067a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveStraight
+  speed: 5
 --- !u!1 &4257391952962506794
 GameObject:
   m_ObjectHideFlags: 0
