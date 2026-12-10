@@ -1373,13 +1373,29 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnemySpawner
       objectReference: {fileID: 0}
+    - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6803984031964863290, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6803984031964863290, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6803984031964863290, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1412,6 +1428,10 @@ PrefabInstance:
     - target: {fileID: 6803984031964863290, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9183861481851776102, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1517,8 +1537,8 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 1831012055}
+  - {fileID: 1905768635}
   - {fileID: 1436958003}
   - {fileID: 448379964}
   - {fileID: 120659045}
   - {fileID: 1668252126}
-  - {fileID: 1905768635}

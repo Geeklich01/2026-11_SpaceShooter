@@ -52,7 +52,7 @@ MonoBehaviour:
   minWaveSize: 3
   maxWaveSize: 5
   spawnWaveDelay: 3
-  spawnDelay: 0.5
+  spawnDelay: 0.55
 --- !u!1 &3424376846408383888
 GameObject:
   m_ObjectHideFlags: 0

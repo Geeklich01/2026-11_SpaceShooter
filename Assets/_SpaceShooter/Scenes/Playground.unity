@@ -1640,6 +1640,10 @@ PrefabInstance:
       propertyPath: lifeTime
       value: 5000
       objectReference: {fileID: 0}
+    - target: {fileID: 3792563664125058682, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+      propertyPath: speed
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
