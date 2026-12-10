@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 3388568980873292538}
   m_Layer: 0
   m_Name: LimitRight
-  m_TagString: Untagged
+  m_TagString: LimitSide
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -187,7 +187,7 @@ GameObject:
   - component: {fileID: 3116139691141721642}
   m_Layer: 0
   m_Name: LimitBot
-  m_TagString: Untagged
+  m_TagString: LimitBot
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -326,7 +326,7 @@ GameObject:
   - component: {fileID: 298776448102521943}
   m_Layer: 0
   m_Name: LimitLeft
-  m_TagString: Untagged
+  m_TagString: LimitSide
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -465,7 +465,7 @@ GameObject:
   - component: {fileID: 2256309945300503915}
   m_Layer: 0
   m_Name: LimitTop
-  m_TagString: Untagged
+  m_TagString: LimitTop
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
