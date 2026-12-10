@@ -29,7 +29,6 @@ public class EnemyCore : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("LimitBot"))
         {
-            Debug.Log("On Trigger" + collision.name);
             DestroySelf(timeToDestroy);
         }
         

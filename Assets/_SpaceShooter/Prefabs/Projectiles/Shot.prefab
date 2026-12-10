@@ -115,8 +115,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eecb4323f309e1847826b45bae3b2587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shot
-  speed: 10
-  lifeTime: 5
+  speed: 20
+  timeToDestroy: 1
 --- !u!50 &7457103728322072892
 Rigidbody2D:
   serializedVersion: 5
