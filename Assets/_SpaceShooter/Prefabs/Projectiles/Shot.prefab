@@ -115,7 +115,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eecb4323f309e1847826b45bae3b2587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shot
-  speed: 20
+  speed: 10
+  lifeTime: 5
 --- !u!50 &7457103728322072892
 Rigidbody2D:
   serializedVersion: 5
@@ -154,7 +155,7 @@ GameObject:
   - component: {fileID: 1230593162141295316}
   - component: {fileID: 996969060569173247}
   m_Layer: 0
-  m_Name: Fire bolt green1_0
+  m_Name: FireBolt
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

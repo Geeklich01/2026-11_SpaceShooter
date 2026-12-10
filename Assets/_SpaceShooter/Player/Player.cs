@@ -46,14 +46,8 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //transform.position += (Vector3)(rawMovement * 10f * Time.deltaTime);
-        rigidbody.linearVelocity = rawMovement * speed;
-
-        if (mustShoot)
-        {
-            mustShoot = false;
-            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-        }
+        Move();
+        Shoot();
     }
 
     private void OnDisable()
@@ -77,5 +71,20 @@ public class Player : MonoBehaviour
     private void OnShoot(InputAction.CallbackContext context)
     {
         mustShoot = true;
+    }
+
+    private void Move()
+    {
+        //transform.position += (Vector3)(rawMovement * 10f * Time.deltaTime);
+        rigidbody.linearVelocity = rawMovement * speed;
+    }
+
+    private void Shoot()
+    {
+        if (mustShoot)
+        {
+            mustShoot = false;
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+        }
     }
 }

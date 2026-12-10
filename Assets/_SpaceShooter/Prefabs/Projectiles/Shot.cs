@@ -21,6 +21,6 @@ public class Shot : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        rigidbody.linearVelocity = Vector2.up * speed;
+        rigidbody.linearVelocity = transform.up * speed;
     }
 }
