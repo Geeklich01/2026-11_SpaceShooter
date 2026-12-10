@@ -25,12 +25,14 @@ public class EnemyCore : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit(Collider other)
+    private void OnTriggerExit2D(Collider2D collision)
     {
-        if (other.gameObject.CompareTag("LimitBot"))
+        if (collision.gameObject.CompareTag("LimitBot"))
         {
+            Debug.Log("On Trigger" + collision.name);
             DestroySelf(timeToDestroy);
         }
+        
     }
 
     private void DestroySelf(float inSenconds)

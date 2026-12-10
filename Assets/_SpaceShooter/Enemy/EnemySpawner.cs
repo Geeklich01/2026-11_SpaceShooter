@@ -8,8 +8,8 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private Transform botRight;
 
     [Header("Enemies")]
-    [SerializeField] private GameObject enemyPrefab;
-    [SerializeField] private int minWaveSize = 3;
+    [SerializeField] private GameObject[] enemyPrefabs;
+    [SerializeField] private int minWaveSize = 1;
     [SerializeField] private int maxWaveSize = 5;
     
     [Header("Timers")]
@@ -28,11 +28,12 @@ public class EnemySpawner : MonoBehaviour
             int groupSize = Random.Range(minWaveSize, maxWaveSize + 1);
             float randX = Random.Range(topLeft.position.x, botRight.position.x);
             float randY = Random.Range(topLeft.position.y, botRight.position.y);
-            Vector3 spawnPosition = new Vector3(randX, randY);
 
+            Vector3 spawnPosition = new Vector3(randX, randY);
+            int enemyToSpawn = groupSize < 3 ? 1 : 0;
             for (int i = 0; i < groupSize; i++)
             {
-                Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+                Instantiate(enemyPrefabs[enemyToSpawn], spawnPosition, Quaternion.identity);
                 yield return new WaitForSeconds(spawnDelay);
             }
 
