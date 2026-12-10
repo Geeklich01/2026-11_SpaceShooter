@@ -3,10 +3,19 @@ using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
 {
-    [SerializeField] GameObject enemyPrefab;
-    [SerializeField] Transform topLeft;
-    [SerializeField] Transform botRight;
-    [SerializeField] float spawnDelay = 3f;
+    [Header("Limits")]
+    [SerializeField] private Transform topLeft;
+    [SerializeField] private Transform botRight;
+
+    [Header("Enemies")]
+    [SerializeField] private GameObject enemyPrefab;
+    [SerializeField] private int minWaveSize = 3;
+    [SerializeField] private int maxWaveSize = 5;
+    
+    [Header("Timers")]
+    [SerializeField] private float spawnWaveDelay = 1.0f;
+    [SerializeField] private float spawnDelay = 1.0f;
+    
     void Start()
     {
         StartCoroutine(SpawnerRoutine());
@@ -16,14 +25,18 @@ public class EnemySpawner : MonoBehaviour
     {
         while (true)
         {
-            yield return new WaitForSeconds(spawnDelay);
-
+            int groupSize = Random.Range(minWaveSize, maxWaveSize + 1);
             float randX = Random.Range(topLeft.position.x, botRight.position.x);
             float randY = Random.Range(topLeft.position.y, botRight.position.y);
-
             Vector3 spawnPosition = new Vector3(randX, randY);
 
-            Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+            for (int i = 0; i < groupSize; i++)
+            {
+                Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
+                yield return new WaitForSeconds(spawnDelay);
+            }
+
+            yield return new WaitForSeconds(spawnWaveDelay);
         }
     }
 }

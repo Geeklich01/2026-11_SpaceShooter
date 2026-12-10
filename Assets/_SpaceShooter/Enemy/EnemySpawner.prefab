@@ -46,10 +46,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a05c4c00fac702c4596654123eef5209, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  enemyPrefab: {fileID: 2086064413915097053, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
   topLeft: {fileID: 9183861481851776102}
   botRight: {fileID: 2424429646032915556}
-  spawnDelay: 3
+  enemyPrefab: {fileID: 2086064413915097053, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+  minWaveSize: 3
+  maxWaveSize: 5
+  spawnWaveDelay: 3
+  spawnDelay: 0.5
 --- !u!1 &3424376846408383888
 GameObject:
   m_ObjectHideFlags: 0

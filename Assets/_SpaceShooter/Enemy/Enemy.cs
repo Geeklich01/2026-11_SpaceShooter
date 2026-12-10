@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -35,7 +36,11 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        DestroySelf(0f);
+        if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("ShotPlayer"))
+        {
+            Destroy(collision.gameObject);
+            DestroySelf(0f);
+        }
     }
 
     private void Move()
