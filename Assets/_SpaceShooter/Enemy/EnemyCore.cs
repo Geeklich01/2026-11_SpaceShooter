@@ -4,7 +4,7 @@ using UnityEngine;
 public class EnemyCore : MonoBehaviour
 {
     [Header("Properties")]
-    [SerializeField] private float lifeTime = 10f;
+    [SerializeField] private float timeToDestroy = 1.0f;
 
     [Header("Shot")]
     [SerializeField] private GameObject shotPrefab;
@@ -14,11 +14,6 @@ public class EnemyCore : MonoBehaviour
     void Start()
     {
         StartCoroutine(SpawnerRoutine());
-        DestroySelf(lifeTime);
-    }
-
-    void Update()
-    {
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -26,13 +21,26 @@ public class EnemyCore : MonoBehaviour
         if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("ShotPlayer"))
         {
             Destroy(collision.gameObject);
-            DestroySelf(0f);
+            DestroyNow();
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.gameObject.CompareTag("LimitBot"))
+        {
+            DestroySelf(timeToDestroy);
         }
     }
 
     private void DestroySelf(float inSenconds)
     {
         Destroy(gameObject, inSenconds);
+    }
+
+    private void DestroyNow()
+    {
+        DestroySelf(0.0f);
     }
 
     IEnumerator SpawnerRoutine()
