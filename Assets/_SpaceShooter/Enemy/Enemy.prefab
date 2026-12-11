@@ -127,6 +127,10 @@ MonoBehaviour:
   shotPrefab: {fileID: 1802324375338435936, guid: 12771eec1de16df4192e05da058589cb, type: 3}
   shotPosition: {fileID: 870134680903387524}
   shotRate: 3
+  powerUpPrefabs:
+  - {fileID: 2788699947238653484, guid: 63bd6c71da0b07b45a57aba078b93de6, type: 3}
+  - {fileID: 673512446685650063, guid: 2047b780b182c85449ba677669b99d20, type: 3}
+  dropChance: 0.25
 --- !u!114 &3792563664125058682
 MonoBehaviour:
   m_ObjectHideFlags: 0

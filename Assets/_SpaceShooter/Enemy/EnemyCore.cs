@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -11,6 +12,10 @@ public class EnemyCore : MonoBehaviour
     [SerializeField] private GameObject shotPrefab;
     [SerializeField] private Transform shotPosition;
     [SerializeField] private float shotRate = 1.0f;
+
+    [Header("Power-Up Drops")]
+    [SerializeField] private GameObject[] powerUpPrefabs;
+    [SerializeField, Range(0.0f, 1.0f)] private float dropChance = 0.25f;
 
     void Start()
     {
@@ -35,7 +40,19 @@ public class EnemyCore : MonoBehaviour
     {
         ScoreManager.Instance.AddKillScore(baseValue);
         SFXManager.Instance?.PlayEnemyDeath();
+        TryDropPowerUp();
         DestroySelf(0.0f);
+    }
+
+    private void TryDropPowerUp()
+    {
+        if (powerUpPrefabs == null || powerUpPrefabs.Length == 0) return;
+
+        if(UnityEngine.Random.value <= dropChance)
+        {
+            int radomIndex = UnityEngine.Random.Range(0, powerUpPrefabs.Length);
+            Instantiate(powerUpPrefabs[radomIndex], transform.position, Quaternion.identity);
+        }
     }
 
     IEnumerator SpawnerRoutine()
