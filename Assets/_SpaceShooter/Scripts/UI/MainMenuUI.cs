@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 
 public class MainMenuUI : MonoBehaviour
@@ -9,6 +10,10 @@ public class MainMenuUI : MonoBehaviour
     [Header("UI Panels")]
     [SerializeField] private GameObject mainButtonsPanel;
     [SerializeField] private GameObject controlsPanel;
+
+    [Header("Controller First Selected Buttons")]
+    [SerializeField] private GameObject playButton;
+    [SerializeField] private GameObject backButton;
 
     private void Start()
     {
@@ -24,12 +29,20 @@ public class MainMenuUI : MonoBehaviour
     {
         if (mainButtonsPanel != null) mainButtonsPanel.SetActive(false);
         if (controlsPanel != null) controlsPanel.SetActive(true);
+        if (EventSystem.current != null && backButton != null)
+        {
+            EventSystem.current.SetSelectedGameObject(backButton);
+        }
     }
 
     public void CloseControls()
     {
         if (controlsPanel != null) controlsPanel.SetActive(false);
         if (mainButtonsPanel != null) mainButtonsPanel.SetActive(true);
+        if (EventSystem.current != null && playButton != null)
+        {
+            EventSystem.current.SetSelectedGameObject(playButton);
+        }
     }
 
     public void QuitGame()
