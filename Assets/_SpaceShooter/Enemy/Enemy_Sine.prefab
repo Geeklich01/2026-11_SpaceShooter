@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: shotRate
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3666995839706854103, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+      propertyPath: baseValue
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 4009697661862327961, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
       propertyPath: m_Sprite
       value: 

@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2996970416111447027}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44,7 +44,7 @@ GameObject:
   - component: {fileID: 1760424386410926852}
   - component: {fileID: 6958346168721610498}
   - component: {fileID: 7457103728322072892}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Shot
   m_TagString: ShotPlayer
   m_Icon: {fileID: 0}
@@ -117,6 +117,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shot
   speed: 20
   timeToDestroy: 1
+  damage: 20
 --- !u!50 &7457103728322072892
 Rigidbody2D:
   serializedVersion: 5
@@ -154,7 +155,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1230593162141295316}
   - component: {fileID: 996969060569173247}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: FireBolt
   m_TagString: Untagged
   m_Icon: {fileID: 0}

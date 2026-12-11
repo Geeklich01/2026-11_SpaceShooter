@@ -69,6 +69,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3666995839706854103, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
+      propertyPath: baseValue
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 3666995839706854103, guid: becdb94c2b1ea6d4a9d6fd3bfc5eb9c3, type: 3}
       propertyPath: timeToDestroy
       value: 1
       objectReference: {fileID: 0}

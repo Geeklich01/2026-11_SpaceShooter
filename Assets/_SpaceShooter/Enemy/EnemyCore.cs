@@ -5,6 +5,7 @@ public class EnemyCore : MonoBehaviour
 {
     [Header("Properties")]
     [SerializeField] private float timeToDestroy = 1.0f;
+    [SerializeField] private int baseValue = 200;
 
     [Header("Shot")]
     [SerializeField] private GameObject shotPrefab;
@@ -14,15 +15,6 @@ public class EnemyCore : MonoBehaviour
     void Start()
     {
         StartCoroutine(SpawnerRoutine());
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Player") || collision.gameObject.CompareTag("ShotPlayer"))
-        {
-            Destroy(collision.gameObject);
-            DestroyNow();
-        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
@@ -39,8 +31,9 @@ public class EnemyCore : MonoBehaviour
         Destroy(gameObject, inSenconds);
     }
 
-    private void DestroyNow()
+    public void Die()
     {
+        ScoreManager.Instance.AddKillScore(baseValue);
         DestroySelf(0.0f);
     }
 

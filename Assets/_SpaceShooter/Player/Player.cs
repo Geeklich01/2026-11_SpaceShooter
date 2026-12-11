@@ -15,7 +15,6 @@ public class Player : MonoBehaviour
 
     [Header("Properties")]
     [SerializeField] private float speed = 10f;
-    [SerializeField] private float health = 100.0f;
 
     Vector2 rawMovement;
     private Rigidbody2D rigidbody;
@@ -38,13 +37,6 @@ public class Player : MonoBehaviour
         shoot.action.started += OnShoot;
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
     void Update()
     {
         Move();
@@ -84,23 +76,6 @@ public class Player : MonoBehaviour
         {
             mustShoot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
-        }
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Enemy") || collision.gameObject.CompareTag("ShotEnemy"))
-        {
-            health -= 20.0f;
-            if (collision.gameObject.CompareTag("ShotEnemy"))
-            {
-                Destroy(collision.gameObject);                
-            }
-
-            if (health <= 0)
-            {
-                Destroy(gameObject);
-            }
         }
     }
 }

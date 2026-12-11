@@ -46,7 +46,7 @@ GameObject:
   - component: {fileID: 4910735122021553828}
   - component: {fileID: 3388568980873292538}
   - component: {fileID: 1961647079587653886}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: LimitRight
   m_TagString: LimitSide
   m_Icon: {fileID: 0}
@@ -171,7 +171,7 @@ GameObject:
   - component: {fileID: 5372468526758392198}
   - component: {fileID: 3116139691141721642}
   - component: {fileID: 3939795243525407267}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: LimitBot
   m_TagString: LimitBot
   m_Icon: {fileID: 0}
@@ -296,7 +296,7 @@ GameObject:
   - component: {fileID: 8548830236938482958}
   - component: {fileID: 298776448102521943}
   - component: {fileID: 5342936684666552286}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: LimitLeft
   m_TagString: LimitSide
   m_Icon: {fileID: 0}
@@ -421,7 +421,7 @@ GameObject:
   - component: {fileID: 987432021077392876}
   - component: {fileID: 2256309945300503915}
   - component: {fileID: 1618706543986910413}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: LimitTop
   m_TagString: LimitTop
   m_Icon: {fileID: 0}

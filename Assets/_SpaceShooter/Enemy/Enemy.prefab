@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4082566811889592573}
   - component: {fileID: 3666995839706854103}
   - component: {fileID: 3792563664125058682}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Enemy
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -123,6 +123,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   timeToDestroy: 1
+  baseValue: 200
   shotPrefab: {fileID: 1802324375338435936, guid: 12771eec1de16df4192e05da058589cb, type: 3}
   shotPosition: {fileID: 870134680903387524}
   shotRate: 3
@@ -149,7 +150,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6388588122719534943}
   - component: {fileID: 4009697661862327961}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -240,7 +241,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8391256828196168461}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -272,7 +273,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 870134680903387524}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ShotPosition
   m_TagString: Untagged
   m_Icon: {fileID: 0}

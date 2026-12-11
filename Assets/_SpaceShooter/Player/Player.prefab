@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6058724974027254690}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4995292986253596412}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ShotPosition
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73,9 +73,10 @@ GameObject:
   m_Component:
   - component: {fileID: 3708363685076737430}
   - component: {fileID: 1483447050624079583}
-  - component: {fileID: 1943235106012685677}
   - component: {fileID: 2764473306711859625}
-  m_Layer: 0
+  - component: {fileID: 1943235106012685677}
+  - component: {fileID: 3451561991224835276}
+  m_Layer: 6
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -136,24 +137,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.5, y: 0.6}
   m_Direction: 0
---- !u!114 &1943235106012685677
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8190638140455966368}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e15da3ca2064544086f5d11dae407c5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
-  shotPrefab: {fileID: 7771104205276462681, guid: 2d250630463ac214bb4d6bc4c7beb602, type: 3}
-  shotPosition: {fileID: 4995292986253596412}
-  move: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  shoot: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  speed: 10
-  health: 200
 --- !u!50 &2764473306711859625
 Rigidbody2D:
   serializedVersion: 5
@@ -181,6 +164,36 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
+--- !u!114 &1943235106012685677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8190638140455966368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e15da3ca2064544086f5d11dae407c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
+  shotPrefab: {fileID: 7771104205276462681, guid: 2d250630463ac214bb4d6bc4c7beb602, type: 3}
+  shotPosition: {fileID: 4995292986253596412}
+  move: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  shoot: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  speed: 10
+--- !u!114 &3451561991224835276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8190638140455966368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ea1d5feadca2c14f831b3223071ed11, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
 --- !u!1 &8745796482791346907
 GameObject:
   m_ObjectHideFlags: 0
@@ -191,7 +204,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1710580220111669650}
   - component: {fileID: 2895868159146019368}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
