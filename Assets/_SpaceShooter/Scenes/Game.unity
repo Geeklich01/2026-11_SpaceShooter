@@ -2482,6 +2482,10 @@ PrefabInstance:
       value: EnemySpawner
       objectReference: {fileID: 0}
     - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2424429646032915556, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -2577,6 +2581,10 @@ PrefabInstance:
       propertyPath: 'enemyPrefabs.Array.data[2]'
       value: 
       objectReference: {fileID: 7716359816759876668, guid: ea9988a457995aa4eb7b6f8f1120c145, type: 3}
+    - target: {fileID: 9183861481851776102, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6
+      objectReference: {fileID: 0}
     - target: {fileID: 9183861481851776102, guid: 670437ac8d90e414aa64d5786a76c8b1, type: 3}
       propertyPath: m_LocalPosition.y
       value: 1

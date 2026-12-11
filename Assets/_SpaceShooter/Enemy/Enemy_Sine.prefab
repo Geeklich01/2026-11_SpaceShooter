@@ -99,5 +99,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSine
   speed: 1.5
-  frequency: 1
-  amplitude: 4
+  frequency: 0.5
+  amplitude: 8
