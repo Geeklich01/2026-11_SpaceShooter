@@ -34,6 +34,7 @@ public class EnemyCore : MonoBehaviour
     public void Die()
     {
         ScoreManager.Instance.AddKillScore(baseValue);
+        SFXManager.Instance?.PlayEnemyDeath();
         DestroySelf(0.0f);
     }
 

@@ -21,10 +21,12 @@ public class PlayerHealth : MonoBehaviour
     {
         currentHealth = Mathf.Clamp(currentHealth - damage, 0, maxHealth);
         OnHealthChanged?.Invoke(currentHealth, maxHealth);
+        SFXManager.Instance?.PlayPlayerHit();
 
         if (currentHealth <= 0)
         {
             OnPlayerDied?.Invoke();
+            SFXManager.Instance?.PlayGameOver();
             Destroy(gameObject);
         }
     }

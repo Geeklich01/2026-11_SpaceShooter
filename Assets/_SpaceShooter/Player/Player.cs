@@ -75,6 +75,7 @@ public class Player : MonoBehaviour
         {
             mustShoot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            SFXManager.Instance?.PlayPlayerShoot();
         }
     }
 }
