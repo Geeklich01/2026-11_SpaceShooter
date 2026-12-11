@@ -179,7 +179,7 @@ MonoBehaviour:
   shotPrefab: {fileID: 7771104205276462681, guid: 2d250630463ac214bb4d6bc4c7beb602, type: 3}
   shotPosition: {fileID: 4995292986253596412}
   move: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  shoot: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  shoot: {fileID: -2099379676528639254, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   speed: 10
 --- !u!114 &3451561991224835276
 MonoBehaviour:

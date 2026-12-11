@@ -1831,18 +1831,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1483447050624079583, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1943235106012685677, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
-      propertyPath: shoot
-      value: 
-      objectReference: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 1943235106012685677, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
-      propertyPath: shotPrefab
-      value: 
-      objectReference: {fileID: 7771104205276462681, guid: 2d250630463ac214bb4d6bc4c7beb602, type: 3}
     - target: {fileID: 3708363685076737430, guid: 7eb99ba84b59b7341a36e885e5452ba0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.681

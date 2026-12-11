@@ -8,6 +8,7 @@ public class PlayerHealth : MonoBehaviour
     private int currentHealth;
 
     public event Action<int, int> OnHealthChanged;
+    public event Action OnPlayerDied;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,6 +24,7 @@ public class PlayerHealth : MonoBehaviour
 
         if (currentHealth <= 0)
         {
+            OnPlayerDied?.Invoke();
             Destroy(gameObject);
         }
     }
